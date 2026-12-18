@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.bak*
+*.codex_bak*
+codex_backup*/
+*.lnk
+Program/Network_Calculator/projects/
+Program/Network_Calculator/inbox_inputs/

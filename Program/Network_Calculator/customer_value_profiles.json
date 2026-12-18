@@ -1,0 +1,103 @@
+[
+  {
+    "field_name": "descriptio",
+    "mapping": {
+      "factory": {
+        "band": "STANDARD",
+        "raw": "factory",
+        "weight": 1.0
+      },
+      "hospital": {
+        "band": "STANDARD",
+        "raw": "hospital",
+        "weight": 1.0
+      },
+      "hotel": {
+        "band": "STANDARD",
+        "raw": "hotel",
+        "weight": 1.0
+      },
+      "house": {
+        "band": "STANDARD",
+        "raw": "house",
+        "weight": 1.0
+      },
+      "househouse": {
+        "band": "STANDARD",
+        "raw": "househouse",
+        "weight": 1.0
+      },
+      "mill": {
+        "band": "STANDARD",
+        "raw": "mill",
+        "weight": 1.0
+      },
+      "nan": {
+        "band": "STANDARD",
+        "raw": "nan",
+        "weight": 1.0
+      },
+      "office": {
+        "band": "CRITICAL",
+        "raw": "office",
+        "weight": 100.0
+      },
+      "shop": {
+        "band": "STANDARD",
+        "raw": "shop",
+        "weight": 1.0
+      }
+    },
+    "notes": "",
+    "profile_name": "Test 1"
+  },
+  {
+    "field_name": "unit_type",
+    "mapping": {
+      "clinic": {
+        "band": "CRITICAL",
+        "raw": "Clinic",
+        "weight": 100.0
+      },
+      "house": {
+        "band": "MEDIUM",
+        "raw": "House",
+        "weight": 8.0
+      },
+      "school": {
+        "band": "HIGH",
+        "raw": "School",
+        "weight": 25.0
+      },
+      "shop": {
+        "band": "STANDARD",
+        "raw": "Shop",
+        "weight": 1.0
+      }
+    },
+    "notes": "",
+    "profile_name": "validation test"
+  },
+  {
+    "field_name": "unit_type",
+    "mapping": {
+      "clinic": {
+        "band": "CRITICAL",
+        "raw": "Clinic",
+        "weight": 100.0
+      },
+      "house": {
+        "band": "HIGH",
+        "raw": "House",
+        "weight": 25.0
+      },
+      "school": {
+        "band": "MEDIUM",
+        "raw": "School",
+        "weight": 8.0
+      }
+    },
+    "notes": "",
+    "profile_name": "validation test 2"
+  }
+]
